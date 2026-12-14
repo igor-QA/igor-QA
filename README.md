@@ -1,6 +1,6 @@
 # Hello! <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">
 
-**My name is Igor Pavlov. I have 7+ years of work experience as QA Engineer and Systems Analyst.**  
+**My name is Igor Pavlov. I have 8+ years of work experience as QA Engineer and Systems Analyst.**  
 **I love coding in Java, learn something new and travel a lot.**
 
 ## 🔧 Technologies & Tools 
